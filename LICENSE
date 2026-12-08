@@ -1,0 +1,57 @@
+===============================================================================
+CAMILABS.IO COMMUNITY NON-COMMERCIAL FREEWARE LICENSE
+(LICENCIA COMUNITARIA FREEWARE NO COMERCIAL — PARA LA GENTE Y POR LA GENTE)
+===============================================================================
+
+Copyright (c) 2026 Camilabs.io & the GitHub Ender-3 V3 SE Community
+
+-------------------------------------------------------------------------------
+ESPAÑOL
+-------------------------------------------------------------------------------
+Este software ("Ender 3 V3 SE — Camilabs.io") es FREEWARE 100% GRATUITO,
+abierto y apoyado por la comunidad de GitHub para el desarrollo y mejora de
+la impresora Creality Ender-3 V3 SE.
+
+PERMISOS:
+  1. Uso personal, educativo, de taller y comunitario totalmente GRATUITO.
+  2. Se permite descargar, compilar, estudiar, modificar, mejorar y redistribuir
+     este software y su código fuente de manera libre y sin costo alguno.
+  3. Toda copia o versión derivada debe conservar este aviso de autoría de
+     Camilabs.io y de la comunidad de GitHub, bajo estas mismas condiciones.
+
+PROHIBICIÓN ESTRICTA DE VENTA Y COMERCIALIZACIÓN:
+  - Queda ESTRICTAMENTE PROHIBIDO vender, revender, alquilar, licenciar por
+    pago, colocar detrás de muros de pago (paywalls), cobrar por descargas o
+    incluir este software en paquetes comerciales con fines de lucro.
+  - Este programa es PARA LA GENTE Y POR LA GENTE. Si alguien te cobró por
+    este software, solicita tu reembolso de inmediato.
+
+EXENCIÓN DE GARANTÍA:
+  Este software se entrega "TAL CUAL" ("AS IS"), sin garantía de ningún tipo.
+  El usuario es responsable de operar su impresora 3D / CNC siguiendo las
+  normas de seguridad eléctrica, mecánica y térmica.
+
+-------------------------------------------------------------------------------
+ENGLISH
+-------------------------------------------------------------------------------
+This software ("Ender 3 V3 SE — Camilabs.io") is 100% FREEWARE, open-source,
+and supported by the GitHub community for the development and enhancement of
+the Creality Ender-3 V3 SE 3D printer.
+
+PERMISSIONS:
+  1. Completely FREE for personal, educational, workshop, and community use.
+  2. You are free to download, compile, study, modify, improve, and share both
+     the source code and compiled binaries at zero cost.
+  3. Any redistribution or derivative work must keep this license and credit
+     notice to Camilabs.io and the GitHub community under these same terms.
+
+STRICT NON-COMMERCIAL / NOT-FOR-SALE CLAUSE:
+  - It is STRICTLY FORBIDDEN to sell, resell, rent, monetize behind paywalls,
+    charge for downloads, or bundle this software commercially for profit.
+  - This software is FOR THE PEOPLE, BY THE PEOPLE. If you paid for this
+    program, demand a refund immediately.
+
+DISCLAIMER OF WARRANTY:
+  This software is provided "AS IS", without warranty of any kind. Users are
+  solely responsible for safe mechanical, electrical, and thermal operation
+  of their 3D printer / CNC hardware.

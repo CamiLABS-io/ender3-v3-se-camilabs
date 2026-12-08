@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run / Debug Ender 3 V3 SE — Camilabs.io (MSVC)",
+      "type": "cppvsdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/Ender3_Control_Center.exe",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}/build",
+      "environment": [],
+      "console": "externalTerminal",
+      "preLaunchTask": "Build Ender 3 V3 SE — Camilabs.io (Release Portable)"
+    }
+  ]
+}
