@@ -6,8 +6,9 @@ Este documento detalla la base y mejoras de firmware compatibles con **Ender 3 V
 
 ---
 
-## Base Upstream
-- Repositorio oficial Creality Marlin Ender-3 V3 SE: `CrealityOfficial/Ender-3V3-SE` (`STM32F103RET6_creality`, Marlin `2.0.8.x`).
+## Base Upstream y Prerrequisito de Pantalla (microSD LCD)
+- Basado en el firmware comunitario [`navaismo/Ender-3V3-SE`](https://github.com/navaismo/Ender-3V3-SE) (`V1.1.0C`, grilla 6×6) y el repositorio oficial [`CrealityOfficial/Ender-3V3-SE`](https://github.com/CrealityOfficial/Ender-3V3-SE) (`STM32F103RET6_creality`, Marlin `2.0.8.x`).
+- **Importante — Firmware de la Pantalla (microSD trasera):** Requiere tener previamente instalado el firmware oficial de pantalla de Creality **`V1.0.6` o superior** (carpeta `TJC_SET` flasheada mediante una tarjeta **microSD** en la ranura trasera de la pantalla LCD). Si tu impresora ya está en `1.0.6` o superior, no hace falta volver a flashear la pantalla.
 - Compilación mediante **PlatformIO** (extensión de Visual Studio Code) con entorno `STM32F103RET6_creality`.
 
 ---
@@ -40,7 +41,8 @@ Este documento detalla la base y mejoras de firmware compatibles con **Ender 3 V
 ---
 
 ## Cómo Flashear un `.bin` en la Ender-3 V3 SE (Placa C13)
-1. Formatea una tarjeta SD (recomendado **≤ 8 GB**) en **FAT32** con **tamaño de unidad de asignación de `4096 bytes`**.
-2. Copia únicamente el archivo `.bin` en la raíz con un **nombre corto nuevo** (ej. `ia4fix.bin`, distinto al último flasheado).
-3. Con la impresora apagada, inserta la SD y enciéndela. Espera ~15–20 segundos hasta que arranque el menú.
-4. Verifica en el programa (pestaña **Sensores**) que `M115` muestre la versión instalada y ejecuta **`M502`** + **`M500`** si cambiaste de rama de firmware.
+1. **Pantalla LCD (solo si tu impresora es anterior a `V1.0.6`):** copia la carpeta `TJC_SET` oficial de Creality `V1.0.6` en una tarjeta **microSD** (FAT32, `4096 bytes`), insértala en la **ranura trasera de la pantalla**, enciende la impresora hasta que termine la actualización y retira la microSD.
+2. **Placa base C13:** formatea una tarjeta **SD estándar** (recomendado **≤ 8 GB**) en **FAT32** con **tamaño de unidad de asignación de `4096 bytes`**.
+3. Copia únicamente el archivo `.bin` en la raíz con un **nombre corto nuevo** (ej. `ia4fix.bin`, distinto al último flasheado).
+4. Con la impresora apagada, inserta la SD en la **ranura principal de la impresora (no en la pantalla)** y enciéndela. Espera ~15–20 segundos hasta que arranque el menú.
+5. Verifica en el programa (pestaña **Sensores**) que `M115` muestre la versión instalada (`Marlin V1.1.0C_IA4`) y ejecuta una nivelación nueva.

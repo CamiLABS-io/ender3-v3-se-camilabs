@@ -44,11 +44,17 @@ Centro de control nativo de escritorio (C++17 / Win32 puro, ~970 KB portable sin
 | **Todos los ajustes CNC en vivo (TMC2208 `M906/M569/M913`, Input Shaping `M593`, Linear Advance `M900`, Skew `M852`, `M48`)** | ⚠️ Parcial según versión | ✅ **100% verificado** |
 
 ### Cómo instalar el firmware `ia4fix.bin` (Solo Placa C13 — Ender-3 V3 SE)
+> **Requisito previo de pantalla (microSD trasera del LCD):**  
+> Antes de instalar `ia4fix.bin`, la pantalla de tu Ender-3 V3 SE debe estar en el **firmware oficial de Creality `V1.0.6` o superior** (carpeta `TJC_SET` instalada mediante una tarjeta **microSD** en la ranura trasera de la pantalla). Si tu impresora **ya tiene `1.0.6` o superior**, no necesitas tocar la pantalla y puedes pasar directo al paso 1.
+
 1. Verifica que tu impresora sea **Creality Ender-3 V3 SE con placa base C13** (`GD32F303RET6` / `STM32F103RET6`).
-2. Formatea una tarjeta SD (**≤ 8 GB**) en **FAT32** con **tamaño de unidad de asignación `4096 bytes`**.
-3. Copia el archivo **`ia4fix.bin`** (descargado desde **Releases**) en la raíz de la tarjeta SD.
-4. Con la impresora **apagada**, inserta la SD y enciéndela. Espera **15–20 segundos** hasta que cargue la pantalla principal.
-5. Conecta por USB-C, abre la pestaña **Sensores** y verifica que aparezca **`Marlin V1.1.0C_IA4`** y la lectura en vivo del **HX711**.
+2. Si vienes de una versión anterior a `1.0.6`, actualiza primero la pantalla (microSD trasera con la carpeta `TJC_SET` de Creality `V1.0.6` en FAT32 4096 bytes).
+3. Formatea una tarjeta **SD estándar** (**≤ 8 GB**) en **FAT32** con **tamaño de unidad de asignación `4096 bytes`**.
+4. Copia **`ia4fix.bin`** (descargado desde **Releases**) en la raíz de la tarjeta SD.
+5. Con la impresora **apagada**, inserta la SD en la **ranura principal de la impresora (NO en la pantalla)** y enciéndela. Espera **15–20 segundos** hasta que cargue el menú.
+6. Conecta por USB-C, abre la pestaña **Sensores** y verifica que aparezca **`Marlin V1.1.0C_IA4`** y la lectura en vivo del **HX711**.
+
+*(Basado en el firmware comunitario `navaismo/Ender-3V3-SE` `V1.1.0C` y `CrealityOfficial/Ender-3V3-SE`.)*
 
 ---
 
