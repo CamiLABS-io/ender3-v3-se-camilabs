@@ -30,7 +30,29 @@ Centro de control nativo de escritorio (C++17 / Win32 puro, ~970 KB portable sin
 
 ---
 
-## 2. Características Principales
+## 2. ¿Es necesario instalar el firmware `ia4fix.bin` (`V1.1.0C_IA4`)?
+
+> **IMPORTANTE — RECOMENDADO INSTALAR EL FIRMWARE COMUNITARIO (`ia4fix.bin`):**  
+> Aunque el programa conecta y funciona de forma básica con el firmware de fábrica de Creality, **para desbloquear el 100% de las funciones del programa es necesario instalar el firmware modificado `V1.1.0C_IA4` (`ia4fix.bin`)** (disponible en la sección **Releases** de este repositorio y documentado en [firmware/README.md](firmware/README.md)).
+
+| Función del Programa | Firmware Stock Creality | Firmware Comunitario `V1.1.0C_IA4` (`ia4fix.bin`) |
+|---|---|---|
+| Control manual (Jog), temperaturas, imprimir desde SD, planos 2D, malla 6×6 en vivo (`G30`) | ✅ Sí | ✅ Sí |
+| **Monitor en vivo del sensor de presión HX711 (`M8016`) + bloqueo automático de seguridad Auto Z-Offset** | ❌ No disponible | ✅ **Sí (requiere `ia4fix.bin`)** |
+| **Nombres largos reales de archivos SD (`M33`) y parada rápida (`EMERGENCY_PARSER`)** | ⚠️ Limitado según versión | ✅ **Sí (incluido)** |
+| **Precisión CR-Touch mejorada (`EXTRA_PROBING 1`), `JUNCTION_DEVIATION_MM 0.04` y correcciones de `AutoOffset`** | ❌ No | ✅ **Sí (incluido)** |
+| **Todos los ajustes CNC en vivo (TMC2208 `M906/M569/M913`, Input Shaping `M593`, Linear Advance `M900`, Skew `M852`, `M48`)** | ⚠️ Parcial según versión | ✅ **100% verificado** |
+
+### Cómo instalar el firmware `ia4fix.bin` (Solo Placa C13 — Ender-3 V3 SE)
+1. Verifica que tu impresora sea **Creality Ender-3 V3 SE con placa base C13** (`GD32F303RET6` / `STM32F103RET6`).
+2. Formatea una tarjeta SD (**≤ 8 GB**) en **FAT32** con **tamaño de unidad de asignación `4096 bytes`**.
+3. Copia el archivo **`ia4fix.bin`** (descargado desde **Releases**) en la raíz de la tarjeta SD.
+4. Con la impresora **apagada**, inserta la SD y enciéndela. Espera **15–20 segundos** hasta que cargue la pantalla principal.
+5. Conecta por USB-C, abre la pestaña **Sensores** y verifica que aparezca **`Marlin V1.1.0C_IA4`** y la lectura en vivo del **HX711**.
+
+---
+
+## 3. Características Principales
 
 ### Panel Principal (5 Secciones + Barra Superior)
 1. **Preparar:** Control manual de ejes (Jog XY/Z/Home), 4 botones de precalentamiento **100% editables** (nombre, boquilla, cama, ventilador), extrusión/retracción con protección contra extrusión en frío y botón **Cambio / Limpieza** (posición de servicio).
@@ -66,7 +88,7 @@ Todo es configurable (nada queda fijo), guardado en `%LOCALAPPDATA%\Ender3Contro
 
 ---
 
-## 3. Requerimientos para Compilar en Otro Computador (100% Replicable)
+## 4. Requerimientos para Compilar en Otro Computador (100% Replicable)
 
 Cualquier persona puede clonar este repositorio y compilar el ejecutable portable en Windows usando **Visual Studio Code**, **Visual Studio**, **CMake** o **MinGW-w64**.
 
@@ -93,7 +115,7 @@ cmake --build build --config Release
 
 ---
 
-## 4. Estructura del Repositorio
+## 5. Estructura del Repositorio
 
 ```text
 ender3-v3-se-camilabs/
@@ -121,8 +143,8 @@ ender3-v3-se-camilabs/
 
 ---
 
-## 5. Licencia y Espíritu Comunitario
+## 6. Licencia y Espíritu Comunitario
 
-**Ender 3 V3 SE — Camilabs.io** es **Freeware 100% gratuito**, impulsado por **Camilabs.io** y apoyado por la comunidad de GitHub.  
-- **Prohibida su venta, reventa o comercialización.**  
+**Ender 3 V3 SE — Camilabs.io** es **Freeware 100% gratuito**, impulsado por **Camilabs.io** y apoyado por la comunidad de GitHub y el mundo, ¡Gracias Camilo Vilches Infante!.  
+- **Prohibida su venta, reventa o comercialización.** 
 - **Software para la gente y por la gente.** Consulta todos los términos en [LICENSE](LICENSE).

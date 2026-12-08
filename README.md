@@ -26,7 +26,29 @@ A lightweight, zero-dependency native **Win32 C++17** desktop control center (~9
 
 ---
 
-## 2. Highlights
+## 2. Do You Need to Install the Custom Firmware (`ia4fix.bin` — `V1.1.0C_IA4`)?
+
+> **IMPORTANT — CUSTOM FIRMWARE STRONGLY RECOMMENDED (`ia4fix.bin`):**  
+> While basic printing, movement, temperatures, 2D views, and live 6×6 `G30` leveling work on stock Creality firmware, **installing the companion community firmware `V1.1.0C_IA4` (`ia4fix.bin` from GitHub Releases) is required to unlock 100% of the features** (see full details in [firmware/README.md](firmware/README.md)).
+
+| Feature | Stock Creality Firmware | Community Firmware `V1.1.0C_IA4` (`ia4fix.bin`) |
+|---|---|---|
+| Manual jog, temperatures, SD print, live 2D views, live 6×6 bed leveling (`G30`) | ✅ Yes | ✅ Yes |
+| **Live HX711 Load Cell Monitor (`M8016`) + Auto Z-Offset saturation safety guard** | ❌ Not available | ✅ **Yes (requires `ia4fix.bin`)** |
+| **Real long SD filenames (`M33`) & fast `EMERGENCY_PARSER`** | ⚠️ Varies by version | ✅ **Yes (enabled)** |
+| **Improved CR-Touch probing (`EXTRA_PROBING 1`), `JUNCTION_DEVIATION_MM 0.04` & `AutoOffset` fixes** | ❌ No | ✅ **Yes (included)** |
+| **Full CNC tuning tabs (TMC2208 `M906/M569/M913`, Input Shaping `M593`, Linear Advance `M900`, Skew `M852`, `M48`)** | ⚠️ Partial | ✅ **100% verified** |
+
+### Quick Flashing Guide (`ia4fix.bin` — C13 Mainboard Only)
+1. Confirm your printer is a **Creality Ender-3 V3 SE with C13 mainboard**.
+2. Format an SD card (**≤ 8 GB**) as **FAT32** with **`4096 bytes` allocation unit size**.
+3. Copy **`ia4fix.bin`** (from **Releases**) to the root of the SD card.
+4. Power **off** the printer, insert the SD card, and power **on**. Wait **15–20 seconds** for the UI to boot.
+5. Connect via USB-C, open the **Sensors** tab, and confirm **`Marlin V1.1.0C_IA4`** + live **HX711** readout.
+
+---
+
+## 3. Highlights
 
 - **Bilingual UI (Spanish default / English)** switchable live in Settings (`Tab 1`).
 - **Configurable Measurement Units:** **Celsius (°C) / Fahrenheit (°F)** and **mm·cm / Inches (in)** across temperatures, positions, 2D Cartesian axes, Z-Offset, and bed mesh.
@@ -51,7 +73,7 @@ A lightweight, zero-dependency native **Win32 C++17** desktop control center (~9
 
 ---
 
-## 3. Building From Source (VS Code, Visual Studio, CMake, or MinGW-w64)
+## 4. Building From Source (VS Code, Visual Studio, CMake, or MinGW-w64)
 
 Anyone can clone and compile the exact standalone binary in seconds:
 
@@ -77,6 +99,6 @@ Output binary: `build\Ender3_Control_Center.exe`.
 
 ---
 
-## 4. License
+## 5. License
 
 **Camilabs.io Community Non-Commercial Freeware License** — Free to use, build, study, and share. **Selling or monetizing this software is strictly prohibited.** See [LICENSE](LICENSE).
