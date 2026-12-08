@@ -45,10 +45,11 @@ Centro de control nativo de escritorio (C++17 / Win32 puro, ~970 KB portable sin
 
 ### Cómo instalar el firmware `ia4fix.bin` (Solo Placa C13 — Ender-3 V3 SE)
 > **Requisito previo de pantalla (microSD trasera del LCD):**  
-> Antes de instalar `ia4fix.bin`, la pantalla de tu Ender-3 V3 SE debe estar en el **firmware oficial de Creality `V1.0.6` o superior** (carpeta `TJC_SET` instalada mediante una tarjeta **microSD** en la ranura trasera de la pantalla). Si tu impresora **ya tiene `1.0.6` o superior**, no necesitas tocar la pantalla y puedes pasar directo al paso 1.
+> Antes de instalar `ia4fix.bin`, la pantalla de tu Ender-3 V3 SE debe estar en el **firmware oficial de Creality `V1.0.6` o superior** (carpeta `TJC_SET` instalada mediante una tarjeta **microSD** en la ranura trasera de la pantalla). Si tu impresora **ya tiene `1.0.6` o superior**, no necesitas tocar la pantalla y puedes pasar directo al paso 3.  
+> El archivo de pantalla oficial de Creality (`V1.1.0`, `TJC_SET/tjc.tft`) viene incluido en **Releases** y en [`firmware/TJC_SET_Screen_V1.1.0.zip`](firmware/TJC_SET_Screen_V1.1.0.zip).
 
 1. Verifica que tu impresora sea **Creality Ender-3 V3 SE con placa base C13** (`GD32F303RET6` / `STM32F103RET6`).
-2. Si vienes de una versión anterior a `1.0.6`, actualiza primero la pantalla (microSD trasera con la carpeta `TJC_SET` de Creality `V1.0.6` en FAT32 4096 bytes).
+2. **Solo si tu pantalla es anterior a `1.0.6`:** descomprime **`TJC_SET_Screen_V1.1.0.zip`** y copia la carpeta **`TJC_SET`** completa (con `tjc.tft` adentro) en la raíz de una **microSD** (FAT32, `4096 bytes`). Apaga la impresora, inserta la microSD en la **ranura trasera de la pantalla**, enciéndela hasta que termine de actualizar, apágala y retira la microSD.
 3. Formatea una tarjeta **SD estándar** (**≤ 8 GB**) en **FAT32** con **tamaño de unidad de asignación `4096 bytes`**.
 4. Copia **`ia4fix.bin`** (descargado desde **Releases**) en la raíz de la tarjeta SD.
 5. Con la impresora **apagada**, inserta la SD en la **ranura principal de la impresora (NO en la pantalla)** y enciéndela. Espera **15–20 segundos** hasta que cargue el menú.

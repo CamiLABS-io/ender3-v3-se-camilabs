@@ -41,10 +41,11 @@ A lightweight, zero-dependency native **Win32 C++17** desktop control center (~9
 
 ### Quick Flashing Guide (`ia4fix.bin` — C13 Mainboard Only)
 > **Display Prerequisite (Rear LCD microSD Slot):**  
-> Before flashing `ia4fix.bin`, your LCD screen must already be on **official Creality display firmware `V1.0.6` or newer** (`TJC_SET` folder flashed via the **microSD slot on the back of the display**). If your printer is **already on `1.0.6` or newer**, you can skip updating the screen and flash the mainboard directly.
+> Before flashing `ia4fix.bin`, your LCD screen must already be on **official Creality display firmware `V1.0.6` or newer** (`TJC_SET` folder flashed via the **microSD slot on the back of the display**). If your printer is **already on `1.0.6` or newer**, you can skip updating the screen and go straight to step 3.  
+> The official Creality screen firmware (`V1.1.0`, `TJC_SET/tjc.tft`) is included in **Releases** and in [`firmware/TJC_SET_Screen_V1.1.0.zip`](firmware/TJC_SET_Screen_V1.1.0.zip).
 
 1. Confirm your printer is a **Creality Ender-3 V3 SE with C13 mainboard**.
-2. If you are on a version older than `1.0.6`, flash the official Creality `1.0.6` TFT screen files (`TJC_SET`) via the rear LCD microSD slot first.
+2. **Only if your screen is older than `1.0.6`:** unzip **`TJC_SET_Screen_V1.1.0.zip`** and copy the **`TJC_SET`** folder (containing `tjc.tft`) to the root of a **microSD** card (FAT32, `4096 bytes`). Power off, insert the microSD into the **rear LCD slot**, power on until the update completes, power off, and remove the microSD.
 3. Format a standard **SD card** (**≤ 8 GB**) as **FAT32** with **`4096 bytes` allocation unit size**.
 4. Copy **`ia4fix.bin`** (from **Releases**) to the root of the SD card.
 5. Power **off** the printer, insert the SD card into the **printer's main SD slot (NOT the LCD)**, and power **on**. Wait **15–20 seconds** for the UI to boot.
