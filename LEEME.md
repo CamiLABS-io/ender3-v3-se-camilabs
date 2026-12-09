@@ -5,6 +5,12 @@
 
 Centro de control nativo de escritorio (C++17 / Win32 puro, ~970 KB portable sin dependencias) pensado como un **controlador mini-CNC industrial en vivo** para la impresora 3D **Creality Ender-3 V3 SE**.
 
+### Video Demo en YouTube
+
+[![Ver demo en YouTube — Ender 3 V3 SE Camilabs.io](assets/youtube_thumbnail.jpg)](https://youtu.be/k0t_jYBsI0E)
+
+Ver demostración completa en YouTube: https://youtu.be/k0t_jYBsI0E
+
 ---
 
 ## 1. Hardware y Plataforma Soportada

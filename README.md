@@ -5,6 +5,12 @@
 
 A lightweight, zero-dependency native **Win32 C++17** desktop control center (~970 KB single portable `.exe`) engineered as an **industrial mini-CNC live controller** for the **Creality Ender-3 V3 SE** 3D printer.
 
+### YouTube Demo Video
+
+[![Watch YouTube Demo — Ender 3 V3 SE Camilabs.io](assets/youtube_thumbnail.jpg)](https://youtu.be/k0t_jYBsI0E)
+
+Watch the full demo on YouTube: https://youtu.be/k0t_jYBsI0E
+
 ---
 
 ## 1. Hardware & Platform Requirements
