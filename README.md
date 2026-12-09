@@ -12,7 +12,7 @@ A lightweight, zero-dependency native **Win32 C++17** desktop control center (~9
 Watch the full demo on YouTube: https://youtu.be/k0t_jYBsI0E
 
 ### Direct Download (Windows 10/11 64-bit)
-- **Portable App ZIP (recommended to avoid browser `.exe` warnings):** [`assets/Ender3_Control_Center_Win64.zip`](assets/Ender3_Control_Center_Win64.zip) (unzip and run `Ender3_Control_Center.exe`)
+- **Portable App ZIP (1-click direct download):** [Download Ender3_Control_Center_Win64.zip](https://github.com/CamiLABS-io/ender3-v3-se-camilabs/raw/main/assets/Ender3_Control_Center_Win64.zip) (unzip and run `Ender3_Control_Center.exe`)
 - **All files (app, `ia4fix.bin` firmware & `TJC_SET` screen files):** [**Releases**](https://github.com/CamiLABS-io/ender3-v3-se-camilabs/releases)
 
 ---
