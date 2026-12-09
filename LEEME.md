@@ -11,9 +11,8 @@ Centro de control nativo de escritorio (C++17 / Win32 puro, ~970 KB portable sin
 
 Ver demostración completa en YouTube: https://youtu.be/k0t_jYBsI0E
 
-### Descarga Directa (Windows 10/11 64-bit)
-- **Programa portable en ZIP (descarga directa en 1 clic):** [Descargar Ender3_Control_Center_Win64.zip](https://github.com/CamiLABS-io/ender3-v3-se-camilabs/raw/main/assets/Ender3_Control_Center_Win64.zip) (descomprimir y ejecutar `Ender3_Control_Center.exe`)
-- **Todos los archivos (programa, firmware `ia4fix.bin` y pantalla `TJC_SET`):** sección [**Releases**](https://github.com/CamiLABS-io/ender3-v3-se-camilabs/releases)
+### Descarga (Windows 10/11 64-bit)
+- **Última versión oficial (programa, firmware `ia4fix.bin` y pantalla `TJC_SET`):** [**Descargar desde Releases**](https://github.com/CamiLABS-io/ender3-v3-se-camilabs/releases/latest)
 
 ---
 
